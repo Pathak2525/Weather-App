@@ -1,16 +1,65 @@
-# React + Vite
+# 🌤️ Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and responsive **Weather App** built using **React.js**, **Material UI (MUI)**, and the **OpenWeather API**.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+*  Search weather by city name
+*  Display current temperature
+*  Display humidity
+*  Display weather condition
+*  Display minimum and maximum temperature
+*  Display "feels like" temperature
+*  Real-time weather data using OpenWeather API
+*  Clean UI using Material UI
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* JavaScript
+* Material UI (MUI)
+* CSS
+* OpenWeather API
+* Vite
 
-## Expanding the Oxlint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+src/
+├── App.jsx
+├── WeatherApp.jsx
+├── SearchBox.jsx
+├── SearchBox.css
+├── InfoBox.jsx
+├── InfoBox.css
+└── main.jsx
+```
+
+
+Go to the project folder:
+
+```bash
+cd weather-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The application will run on your local development server.
+
+## 🔑 API Key Setup
+
+This project uses the **OpenWeather API**.
+
+Add your OpenWeather API key in `SearchBox.jsx` or, preferably, use a `.env` file.
+
+
