@@ -1,0 +1,14 @@
+.Info-box {
+    width: 100%;
+    text-align: center;
+}
+
+.cardContainer {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.cardContainer .MuiCard-root {
+    text-align: left;
+}
